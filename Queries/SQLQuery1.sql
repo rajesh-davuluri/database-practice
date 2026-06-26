@@ -16,5 +16,7 @@ GROUP BY
 ST.Name, P.FirstName, P.LastName, SOH.TerritoryID, SOH.SubTotal
 HAVING COUNT(DISTINCT SOH.SalesPersonID) > =2
 
+use AdventureWorks2022
+
 
 --GROUP BY ST.TerritoryID, SOH.SubTotal, ST.NAME HAVING SUM(SOH.SUBTOTAL)>0
